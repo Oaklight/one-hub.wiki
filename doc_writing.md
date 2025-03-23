@@ -1,5 +1,12 @@
 # Wiki 文档写作指南
 
+## 前置要求
+
+GitHub wiki git 仅支持 https 连接，目前 github https 连接不再接受账户密码输入，所以你需要自行设置一个 personal access token 以代行的密码功能。
+
+- 相关文档：https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens
+- 你的账户设置：https://github.com/settings/tokens
+
 ## 初始设置
 
 假设项目为 `MartialBE/one-hub`，而你的 GitHub 用户名为 `FOO`。
