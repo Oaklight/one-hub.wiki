@@ -11,6 +11,7 @@
 - [使用方法](Usage)
   - [添加 VertexAI](VertexAI)
   - [重排序 Rerank](Rerank)
+  - [价格更新](prices_update)
 - 开发与文档
   - [简明开发指南](dev)
   - [文档写作](doc_writing)
