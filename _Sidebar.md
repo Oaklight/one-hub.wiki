@@ -11,6 +11,8 @@
 - [使用方法](usage/Usage)
   - [添加 VertexAI](usage/VertexAI)
   - [重排序 Rerank](usage/Rerank)
+- 开发与文档
+  - [文档写作](dev_guide/doc_writing)
 - [常见问题](FAQ)
 
 #### 其他
