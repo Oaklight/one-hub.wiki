@@ -12,6 +12,7 @@
   - [添加 VertexAI](VertexAI)
   - [重排序 Rerank](Rerank)
 - 开发与文档
+  - [简明开发指南](dev)
   - [文档写作](doc_writing)
 - [常见问题](FAQ)
 
