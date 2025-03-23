@@ -3,15 +3,15 @@
 #### Wiki
 
 - [首页](Home)
-- [部署](deployment/Deployment)
-  - [环境变量](deployment/Environment)
-  - [Docker 自动更新容器](deployment/Automatically_Update_with_Docker)
-  - [消息通知配置](deployment/Notify)
-  - [命令行参数](deployment/Cli)
-- [使用方法](usage/Usage)
-  - [添加 VertexAI](usage/VertexAI)
-  - [重排序 Rerank](usage/Rerank)
-- [文档写作](dev_guide/doc_writing)
+- [部署](Deployment)
+  - [环境变量](Environment)
+  - [Docker 自动更新容器](Automatically_Update_with_Docker)
+  - [消息通知配置](Notify)
+  - [命令行参数](Cli)
+- [使用方法](Usage)
+  - [添加 VertexAI](VertexAI)
+  - [重排序 Rerank](Rerank)
+- [文档写作](doc_writing)
 - [常见问题](FAQ)
 
 #### 其他
