@@ -4,12 +4,13 @@
 
 - [首页](Home)
 - [部署](Deployment)
-- [Docker 自动更新容器](Automatically_Update_with_Docker)
-- [环境变量](Environment)
-- [消息通知配置](Notify)
-- [命令行参数](Cli)
-- [添加 VertexAI](VertexAI)
+  - [环境变量](Environment)
+  - [Docker 自动更新容器](Automatically_Update_with_Docker)
+  - [消息通知配置](Notify)
+  - [命令行参数](Cli)
 - [使用方法](Usage)
+  - [添加 VertexAI](VertexAI)
+  - [重排序 Rerank](Rerank)
 - [常见问题](FAQ)
 
 #### 其他
