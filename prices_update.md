@@ -8,9 +8,9 @@
 
 - [Oaklight/onehub_prices](https://github.com/Oaklight/onehub_prices)
 
-  - oneapi_prices.json: 适用于 one-hub 的完整价格表，包含所有供应商：https://oaklight.github.io/onehub_prices/oneapi_prices.json
-  - siliconflow_prices.json: 来自 siliconflow 官方的原始价格数据：https://oaklight.github.io/onehub_prices/onehub_only_prices.json
-  - onehub_only_prices.json: 仅包含供应商 id <= 1000 的核心供应商价格表：https://oaklight.github.io/onehub_prices/siliconflow_prices.json
+  - oneapi_prices.json: 适用于 one-hub 的完整价格表，合并MartialBE/one-hub价格表，另外提供了更多供应商：https://oaklight.github.io/onehub_prices/oneapi_prices.json
+  - siliconflow_prices.json: 来自 siliconflow 官方的价格数据：https://oaklight.github.io/onehub_prices/siliconflow_prices.json
+  - onehub_only_prices.json: 仅包含MartialBE/one-hub目前定义的供应商 id <= 1000 的核心供应商价格表：https://oaklight.github.io/onehub_prices/onehub_only_prices.json
   - 供应商 id 映射：https://oaklight.github.io/onehub_prices/ownedby.json
 
 - [woodchen-ink 维护](https://github.com/MartialBE/one-hub/issues/562#issuecomment-2746243372)
